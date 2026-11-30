@@ -1,6 +1,7 @@
 import streamlit as st
 import openai
 import requests
+import os
 from openrouter import OpenRouter
 import pandas as pd
 import numpy as np
@@ -8,7 +9,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.cluster import KMeans
 
 # Configuration and API Setup
-SCRAPER_API_KEY = "aa6ab9d35128f4e0ca7cfb1cdeae28b1"
+SCRAPER_API_KEY = os.environ.get("SCRAPER_API_KEY", "")
 OPENROUTER_API_KEY = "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"
 
 # Set up page configuration
